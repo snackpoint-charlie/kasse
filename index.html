@@ -346,6 +346,7 @@
       <h1>Snackpoint Charlie</h1>
       <div class="header-buttons">
         <button class="btn" id="settingsBtn">API</button>
+        <button class="btn" id="viewBillsBtn">Rechnungen ansehen</button>
         <button class="btn" id="refreshBtn">Produkte aktualisieren</button>
         <button class="btn" id="uploadBillsBtn">Rechnungen hochladen</button>
       </div>
@@ -411,6 +412,15 @@
     document.getElementById('uploadBillsBtn').addEventListener('click', uploadBills);
     document.getElementById('saveBillBtn').addEventListener('click', saveBill);
     
+    document.getElementById('viewBillsBtn').addEventListener('click', () => {
+      const apiKey = localStorage.getItem('scriptURL');
+      if (apiKey) {
+        // API-Key auch als Backup im sessionStorage speichern
+        sessionStorage.setItem('scriptURL', apiKey);
+      }
+      window.location.href = 'bills-viewer.html';
+    });
+
     document.getElementById('settingsBtn').addEventListener('click', () => {
       const currentURL = localStorage.getItem('scriptURL') || '';
       document.getElementById('apiKeyInput').value = currentURL;
@@ -763,5 +773,4 @@
     }
   </script>
 </body>
-
 </html>
