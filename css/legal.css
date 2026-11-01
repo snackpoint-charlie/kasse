@@ -1,0 +1,24 @@
+.header { padding: 12px; }
+.header h1 { font-size: 20px; font-weight: 500; }
+.btn {
+  padding: 8px 16px;
+  background: #ddd;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #111;
+  text-decoration: none;
+}
+.btn:active { transform: scale(0.96); background: #e8e8e8; }
+
+.legal { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+.legal section { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin-bottom: 12px; }
+.legal h2 { font-size: 20px; font-weight: 500; margin-bottom: 12px; }
+.legal h3 { font-size: 16px; font-weight: 500; margin: 14px 0 6px; }
+.legal p, .legal li { font-size: 14px; line-height: 1.6; margin-bottom: 8px; }
+.legal ul { padding-left: 20px; }
+.legal a { color: #333; }
+.legal .stand { font-size: 12px; color: #999; text-align: right; }
+
+body { display: flex; flex-direction: column; }
+.legal { flex: 1; width: 100%; }
